@@ -1,0 +1,9 @@
+composer create-project laravel/laravel example-app
+---
+php artisan serve
+---
+php artisan migrate
+---
+php artisan migrate:fresh
+---
+php artisan make:model "Table-name" -mcrf       //Create Table model with migration, controller, Models, factory
